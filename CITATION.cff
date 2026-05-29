@@ -1,0 +1,33 @@
+---
+
+## `CITATION.cff`
+
+```bash
+cat > CITATION.cff <<'EOF'
+cff-version: 1.2.0
+message: "If you use this repository, please cite the associated paper."
+title: "Hardware-Aware QAOA for Honeypot Traffic Partitioning on 100+ Qubit IBM Quantum Processors"
+authors:
+  - family-names: Cogburn
+    given-names: Cameron V.
+  - family-names: DeCusatis
+    given-names: Casimer
+  - family-names: Spillane
+    given-names: Evan
+version: "v1.0-arxiv"
+date-released: "2026-05-29"
+license: "MIT"
+repository-code: "https://github.com/YOUR-USERNAME/qddos-honeypot-qaoa"
+preferred-citation:
+  type: article
+  title: "Hardware-Aware QAOA for Honeypot Traffic Partitioning on 100+ Qubit IBM Quantum Processors"
+  authors:
+    - family-names: Cogburn
+      given-names: Cameron V.
+    - family-names: DeCusatis
+      given-names: Casimer
+    - family-names: Spillane
+      given-names: Evan
+  year: 2026
+  notes: "arXiv preprint, version 1"
+EOF

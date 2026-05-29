@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# Environments
+.venv/
+venv/
+env/
+ENV/
+conda-meta/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Secrets and credentials
+.env
+.env.*
+*.pem
+*.key
+*.token
+*.secret
+.qiskit/
+qiskit-ibm.json
+*qiskit*ibm*.json
+*credentials*
+*credential*
+*token*
+*apikey*
+*api_key*
+
+# IBM / cloud account artifacts
+*.cloud.json
+*.account.json
+
+# Raw local data not intended for public release
+*.xlsx
+*.xls
+~$*
+
+# Logs/temp
+*.log
+tmp/
+scratch/
+.cache/
+
+# Ad hoc quick-look outputs
+outputs/*quicklook*.png
