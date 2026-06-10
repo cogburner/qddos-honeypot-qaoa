@@ -1,0 +1,31 @@
+[
+  {
+    "backend_name": "ibm_boston",
+    "logical_qubits": 110,
+    "logical_edges": 181,
+    "qaoa_reps": 1,
+    "logical_cost_interactions": 181,
+    "backend_num_qubits": 156,
+    "backend_coupling_edges": 352,
+    "optimization_level": 1,
+    "template_depth": 80,
+    "template_size": 511,
+    "template_two_qubit_count": 181,
+    "transpiled_depth": 1867,
+    "transpiled_size": 5006,
+    "transpiled_two_qubit_count": 1019,
+    "transpiled_named_2q_count": 1019,
+    "swap_ops_remaining": 0,
+    "extra_two_qubit_over_logical_interactions": 838,
+    "estimated_swap_equivalents": 279.3333333333333,
+    "two_qubit_over_logical_interaction_ratio": 5.629834254143646,
+    "depth_per_logical_interaction": 10.314917127071823,
+    "op_counts": {
+      "sx": 1954,
+      "rz": 1923,
+      "cz": 1019,
+      "measure": 110,
+      "barrier": 1
+    }
+  }
+]

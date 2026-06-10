@@ -1,0 +1,87 @@
+{
+  "output_dir": "outputs/paper_build",
+  "backend_scaling": "ibm_boston",
+  "architecture_backends": [
+    "ibm_boston",
+    "ibm_miami",
+    "ibm_rensselaer"
+  ],
+  "dataset_order": [
+    "H16",
+    "H32",
+    "H66",
+    "H110"
+  ],
+  "colors": {
+    "cost_ratio": "#0072B2",
+    "attack_recall": "#D55E00",
+    "benign_preservation": "#009E73",
+    "balanced_security": "#CC79A7",
+    "random": "#000000",
+    "greedy": "#009E73",
+    "sa": "#E69F00",
+    "qaoa": "#0072B2",
+    "depth": "#0072B2",
+    "two_qubit": "#E69F00",
+    "ratio": "#009E73",
+    "mps": "#D55E00",
+    "hardware": "#0072B2",
+    "H16": "#0072B2",
+    "H32": "#E69F00",
+    "H66": "#009E73",
+    "H110": "#CC79A7"
+  },
+  "titles": {
+    "fig2": "Boston QAOA cost-ratio scaling",
+    "fig3": "Boston QAOA balanced-security scaling",
+    "fig4": "QAOA hardware versus classical baselines",
+    "fig5": "H110 architecture comparison",
+    "fig6": "H110 architecture timing",
+    "fig7": "Boston routing-overhead scaling",
+    "fig8": "H110 routing-overhead comparison",
+    "fig9": "Objective quality versus security quality"
+  },
+  "labels": {
+    "cost_ratio": "cost ratio",
+    "balanced_security": "balanced security score",
+    "time_per_eval": "wall-clock time per optimizer evaluation (s)",
+    "nodes": "event nodes / qubits",
+    "depth": "transpiled depth",
+    "two_qubit": "two-qubit gate count",
+    "ratio": "2q gates / logical edge"
+  },
+  "figure": {
+    "dpi": 300,
+    "single_width": 3.55,
+    "single_height": 2.55,
+    "wide_width": 7.25,
+    "wide_height": 3.0,
+    "font_size": 8,
+    "title_size": 9,
+    "legend_size": 7,
+    "grid_alpha": 0.25
+  },
+  "mps_seed_range": [
+    124,
+    128
+  ],
+  "expected_mps_runs": 5,
+  "scaling_seed_ranges": {
+    "H16": [
+      124,
+      128
+    ],
+    "H32": [
+      124,
+      128
+    ],
+    "H66": [
+      124,
+      128
+    ],
+    "H110": [
+      124,
+      129
+    ]
+  }
+}

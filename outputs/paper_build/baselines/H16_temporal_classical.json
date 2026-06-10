@@ -1,0 +1,52 @@
+[
+  {
+    "method": "best_of_random",
+    "objective_value": 65.79882200754443,
+    "cost_ratio": null,
+    "bitstring": "0000011011111100",
+    "evaluations": 1000,
+    "seed": 123,
+    "attack_recall": 0.5,
+    "benign_preservation": 0.5,
+    "quarantine_precision": 0.75,
+    "balanced_security_score": 0.5,
+    "notes": [
+      "best observed random partition",
+      "mean_objective=37.043974"
+    ]
+  },
+  {
+    "method": "greedy_local_search",
+    "objective_value": 74.28956769606835,
+    "bitstring": "1111111111110000",
+    "evaluations": 11092,
+    "seed": 123,
+    "notes": [
+      "starts=100",
+      "max_passes=100"
+    ],
+    "cost_ratio": null,
+    "attack_recall": 1.0,
+    "benign_preservation": 1.0,
+    "quarantine_precision": 1.0,
+    "balanced_security_score": 1.0
+  },
+  {
+    "method": "simulated_annealing",
+    "objective_value": 74.28956769606835,
+    "bitstring": "0000000000001111",
+    "evaluations": 100100,
+    "seed": 123,
+    "notes": [
+      "reads=100",
+      "steps=1000",
+      "initial_temperature=3.0954",
+      "final_temperature=0.001"
+    ],
+    "cost_ratio": null,
+    "attack_recall": 1.0,
+    "benign_preservation": 1.0,
+    "quarantine_precision": 1.0,
+    "balanced_security_score": 1.0
+  }
+]

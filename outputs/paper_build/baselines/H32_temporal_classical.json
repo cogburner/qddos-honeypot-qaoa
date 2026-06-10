@@ -1,0 +1,52 @@
+[
+  {
+    "method": "best_of_random",
+    "objective_value": 111.7342897741624,
+    "cost_ratio": null,
+    "bitstring": "11001010010010110000111100111011",
+    "evaluations": 1000,
+    "seed": 123,
+    "attack_recall": 0.55,
+    "benign_preservation": 0.5,
+    "quarantine_precision": 0.6470588235294118,
+    "balanced_security_score": 0.525,
+    "notes": [
+      "best observed random partition",
+      "mean_objective=72.453036"
+    ]
+  },
+  {
+    "method": "greedy_local_search",
+    "objective_value": 145.09307084729699,
+    "bitstring": "11110100101100100011000011000110",
+    "evaluations": 41476,
+    "seed": 123,
+    "notes": [
+      "starts=100",
+      "max_passes=100"
+    ],
+    "cost_ratio": null,
+    "attack_recall": 0.6,
+    "benign_preservation": 0.5833333333333334,
+    "quarantine_precision": 0.7058823529411765,
+    "balanced_security_score": 0.5916666666666667
+  },
+  {
+    "method": "simulated_annealing",
+    "objective_value": 145.09307084729699,
+    "bitstring": "00001011010011011101000011000110",
+    "evaluations": 100100,
+    "seed": 123,
+    "notes": [
+      "reads=100",
+      "steps=1000",
+      "initial_temperature=3.37426",
+      "final_temperature=0.001"
+    ],
+    "cost_ratio": null,
+    "attack_recall": 0.8,
+    "benign_preservation": 0.8333333333333334,
+    "quarantine_precision": 0.8888888888888888,
+    "balanced_security_score": 0.8166666666666667
+  }
+]

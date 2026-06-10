@@ -1,0 +1,150 @@
+{
+  "honeypot_dataset": {
+    "name": "H16",
+    "source_path": "H16.xlsx",
+    "sheet_name": "Sheet2",
+    "num_events": 16,
+    "num_attack_events": 12,
+    "num_normal_events": 4,
+    "notes": [
+      "Parsed events from explicit Excel row ranges.",
+      "Parsed event times from configured time column."
+    ]
+  },
+  "graph": {
+    "num_nodes": 16,
+    "edges": [
+      [
+        0,
+        12,
+        1.1523656281150432
+      ],
+      [
+        0,
+        13,
+        0.49191909229579883
+      ],
+      [
+        1,
+        12,
+        2.5306442698459284
+      ],
+      [
+        1,
+        13,
+        4.217084373187085
+      ],
+      [
+        2,
+        12,
+        2.1374014755021062
+      ],
+      [
+        2,
+        13,
+        4.992950798799141
+      ],
+      [
+        3,
+        13,
+        2.9374826921947195
+      ],
+      [
+        3,
+        14,
+        2.5225879338355597
+      ],
+      [
+        4,
+        14,
+        4.095467881005736
+      ],
+      [
+        4,
+        15,
+        1.8726898736826005
+      ],
+      [
+        5,
+        14,
+        4.779110457529676
+      ],
+      [
+        5,
+        15,
+        2.3919675200794623
+      ],
+      [
+        6,
+        14,
+        4.69594451665719
+      ],
+      [
+        6,
+        15,
+        2.4343296537542107
+      ],
+      [
+        7,
+        12,
+        2.1374014755021062
+      ],
+      [
+        7,
+        13,
+        4.992950798799141
+      ],
+      [
+        8,
+        14,
+        4.273371214933318
+      ],
+      [
+        8,
+        15,
+        2.6750489050274235
+      ],
+      [
+        9,
+        14,
+        4.876957061648058
+      ],
+      [
+        9,
+        15,
+        2.2300328971180563
+      ],
+      [
+        10,
+        14,
+        2.662736497476532
+      ],
+      [
+        10,
+        15,
+        4.293131145389963
+      ],
+      [
+        11,
+        14,
+        1.53626531731228
+      ],
+      [
+        11,
+        15,
+        3.3597262163771937
+      ]
+    ],
+    "metadata": {
+      "graph_model": "temporal_bipartite",
+      "num_attack_events": 12,
+      "num_normal_events": 4,
+      "k_nearest": 2,
+      "time_scale": 2.0,
+      "separation_weight": 5.0,
+      "reference_objective_value": 74.28956769606833,
+      "known_global_optimum_for_graph_model": true,
+      "edge_rule": "For each event, connect to k nearest opposite-label events; symmetrize; weight=Wsep*exp(-abs(dt)/tau)."
+    }
+  }
+}

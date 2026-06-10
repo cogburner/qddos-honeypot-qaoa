@@ -1,0 +1,32 @@
+[
+  {
+    "backend_name": "ibm_rensselaer",
+    "logical_qubits": 110,
+    "logical_edges": 181,
+    "qaoa_reps": 1,
+    "logical_cost_interactions": 181,
+    "backend_num_qubits": 127,
+    "backend_coupling_edges": 144,
+    "optimization_level": 1,
+    "template_depth": 80,
+    "template_size": 511,
+    "template_two_qubit_count": 181,
+    "transpiled_depth": 2345,
+    "transpiled_size": 6747,
+    "transpiled_two_qubit_count": 1079,
+    "transpiled_named_2q_count": 1079,
+    "swap_ops_remaining": 0,
+    "extra_two_qubit_over_logical_interactions": 898,
+    "estimated_swap_equivalents": 299.3333333333333,
+    "two_qubit_over_logical_interaction_ratio": 5.961325966850829,
+    "depth_per_logical_interaction": 12.955801104972375,
+    "op_counts": {
+      "rz": 3221,
+      "sx": 2104,
+      "ecr": 1079,
+      "x": 233,
+      "measure": 110,
+      "barrier": 1
+    }
+  }
+]

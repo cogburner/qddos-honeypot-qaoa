@@ -1,0 +1,85 @@
+{
+  "defaults": {
+    "graph_model": "temporal_bipartite",
+    "k_nearest": 2,
+    "time_scale": 2.0,
+    "separation_weight": 5.0,
+    "pseudonymize_sources": true
+  },
+  "datasets": [
+    {
+      "name": "H16",
+      "xlsx": "raw_private/H16.xlsx",
+      "sheet": "Sheet2",
+      "event_row_ranges": [[9, 20], [24, 27]],
+      "section_labels": ["attack", "benign"],
+      "time_col": 1,
+      "source_col": 2,
+      "limit_events": 16,
+      "expected": {
+        "nodes": 16,
+        "edges": 24,
+        "reference_objective_value": 74.28956769606835
+      }
+    },
+    {
+      "name": "H32",
+      "xlsx": "raw_private/H32.xlsx",
+      "sheet": "Sheet1",
+      "data_start_row": 5,
+      "index_col": 1,
+      "time_col": 2,
+      "source_col": 3,
+      "label_col": 4,
+      "limit_events": 32,
+      "expected": {
+        "nodes": 32,
+        "edges": 43,
+        "reference_objective_value": 145.09307084729699
+      }
+    },
+    {
+      "name": "H66",
+      "xlsx": "raw_private/H66.xlsx",
+      "sheet": "Sheet1",
+      "data_start_row": 5,
+      "index_col": 1,
+      "time_col": 2,
+      "source_col": 3,
+      "label_col": 4,
+      "parse_limit_events": 67,
+      "drop_event_indices": [66],
+      "limit_events": 66,
+      "expected": {
+        "nodes": 66,
+        "edges": 92,
+        "reference_objective_value": 315.3261327742107
+      }
+    },
+    {
+      "name": "H110",
+      "xlsx": "raw_private/H110.xlsx",
+      "sheet": "Sheet1",
+      "event_sections": [
+        {
+          "label": "attack",
+          "start_row": 6,
+          "max_events": 90
+        },
+        {
+          "label": "benign",
+          "start_row": 101,
+          "max_events": 20
+        }
+      ],
+      "time_col": 1,
+      "source_col": 2,
+      "limit_events": 110,
+      "expected": {
+        "nodes": 110,
+        "edges": 181,
+        "reference_objective_value": 677.6333333156906
+      }
+    }
+  ]
+}

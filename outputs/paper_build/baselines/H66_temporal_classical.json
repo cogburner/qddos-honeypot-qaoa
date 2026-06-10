@@ -1,0 +1,52 @@
+[
+  {
+    "method": "best_of_random",
+    "objective_value": 214.46915414236335,
+    "cost_ratio": null,
+    "bitstring": "000100101000010001101001001011000100100010011001011001000100101010",
+    "evaluations": 1000,
+    "seed": 123,
+    "attack_recall": 0.6976744186046512,
+    "benign_preservation": 0.4782608695652174,
+    "quarantine_precision": 0.7142857142857143,
+    "balanced_security_score": 0.5879676440849343,
+    "notes": [
+      "best observed random partition",
+      "mean_objective=157.598659"
+    ]
+  },
+  {
+    "method": "greedy_local_search",
+    "objective_value": 315.3261327742107,
+    "bitstring": "101111001111110001101000100001100101011101101001000011010100111010",
+    "evaluations": 155926,
+    "seed": 123,
+    "notes": [
+      "starts=100",
+      "max_passes=100"
+    ],
+    "cost_ratio": null,
+    "attack_recall": 0.5581395348837209,
+    "benign_preservation": 0.5652173913043478,
+    "quarantine_precision": 0.7058823529411765,
+    "balanced_security_score": 0.5616784630940344
+  },
+  {
+    "method": "simulated_annealing",
+    "objective_value": 315.3261327742107,
+    "bitstring": "101111001111101110010111011111100101011101100110111101010011000101",
+    "evaluations": 100100,
+    "seed": 123,
+    "notes": [
+      "reads=100",
+      "steps=1000",
+      "initial_temperature=3.42746",
+      "final_temperature=0.001"
+    ],
+    "cost_ratio": null,
+    "attack_recall": 0.8372093023255814,
+    "benign_preservation": 0.7391304347826086,
+    "quarantine_precision": 0.8571428571428571,
+    "balanced_security_score": 0.788169868554095
+  }
+]

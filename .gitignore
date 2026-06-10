@@ -43,6 +43,8 @@ qiskit-ibm.json
 *.account.json
 
 # Raw local data not intended for public release
+raw_private/*
+!raw_private/.gitkeep
 *.xlsx
 *.xls
 ~$*
@@ -55,3 +57,8 @@ scratch/
 
 # Ad hoc quick-look outputs
 outputs/*quicklook*.png
+
+# Editor backup/autosave files
+*~
+#*#
+.#*

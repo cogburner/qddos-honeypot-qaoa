@@ -1,0 +1,60 @@
+[
+  {
+    "backend_name": "ibm_miami",
+    "logical_qubits": 110,
+    "logical_edges": 181,
+    "qaoa_reps": 1,
+    "logical_cost_interactions": 181,
+    "backend_num_qubits": 120,
+    "backend_coupling_edges": 436,
+    "optimization_level": 1,
+    "template_depth": 80,
+    "template_size": 511,
+    "template_two_qubit_count": 181,
+    "transpiled_depth": 1597,
+    "transpiled_size": 4511,
+    "transpiled_two_qubit_count": 878,
+    "transpiled_named_2q_count": 878,
+    "swap_ops_remaining": 0,
+    "extra_two_qubit_over_logical_interactions": 697,
+    "estimated_swap_equivalents": 232.33333333333334,
+    "two_qubit_over_logical_interaction_ratio": 4.850828729281768,
+    "depth_per_logical_interaction": 8.823204419889503,
+    "op_counts": {
+      "rz": 1851,
+      "sx": 1672,
+      "cz": 878,
+      "measure": 110,
+      "barrier": 1
+    }
+  },
+  {
+    "backend_name": "ibm_boston",
+    "logical_qubits": 110,
+    "logical_edges": 181,
+    "qaoa_reps": 1,
+    "logical_cost_interactions": 181,
+    "backend_num_qubits": 156,
+    "backend_coupling_edges": 352,
+    "optimization_level": 1,
+    "template_depth": 80,
+    "template_size": 511,
+    "template_two_qubit_count": 181,
+    "transpiled_depth": 1813,
+    "transpiled_size": 4922,
+    "transpiled_two_qubit_count": 1007,
+    "transpiled_named_2q_count": 1007,
+    "swap_ops_remaining": 0,
+    "extra_two_qubit_over_logical_interactions": 826,
+    "estimated_swap_equivalents": 275.3333333333333,
+    "two_qubit_over_logical_interaction_ratio": 5.56353591160221,
+    "depth_per_logical_interaction": 10.01657458563536,
+    "op_counts": {
+      "sx": 1915,
+      "rz": 1890,
+      "cz": 1007,
+      "measure": 110,
+      "barrier": 1
+    }
+  }
+]

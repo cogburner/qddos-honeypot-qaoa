@@ -1,0 +1,410 @@
+{
+  "dataset": "H66",
+  "source_workbook": "H66.xlsx",
+  "sheet": "Sheet1",
+  "num_events": 66,
+  "num_attack_events": 43,
+  "num_benign_events": 23,
+  "notes": [
+    "Dropped parsed event indices 66 to reproduce the frozen benchmark subset.",
+    "Parsed event times from configured time column."
+  ],
+  "events": [
+    {
+      "event_id": 0,
+      "time": 0.427799704,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 1,
+      "time": 0.45727838,
+      "label": "benign",
+      "source_id": "source_002"
+    },
+    {
+      "event_id": 2,
+      "time": 2.227728777,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 3,
+      "time": 2.351665779,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 4,
+      "time": 2.482656598,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 5,
+      "time": 3.003274175,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 6,
+      "time": 3.047742237,
+      "label": "benign",
+      "source_id": "source_004"
+    },
+    {
+      "event_id": 7,
+      "time": 3.066819947,
+      "label": "benign",
+      "source_id": "source_005"
+    },
+    {
+      "event_id": 8,
+      "time": 3.600612838,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 9,
+      "time": 3.711137677,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 10,
+      "time": 3.799115626,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 11,
+      "time": 4.292149889,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 12,
+      "time": 4.316493391,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 13,
+      "time": 8.594427328,
+      "label": "benign",
+      "source_id": "source_004"
+    },
+    {
+      "event_id": 14,
+      "time": 9.859133466,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 15,
+      "time": 9.886485856,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 16,
+      "time": 9.939576139,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 17,
+      "time": 10.14695399,
+      "label": "benign",
+      "source_id": "source_005"
+    },
+    {
+      "event_id": 18,
+      "time": 10.59081116,
+      "label": "benign",
+      "source_id": "source_005"
+    },
+    {
+      "event_id": 19,
+      "time": 11.08911398,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 20,
+      "time": 11.94163866,
+      "label": "benign",
+      "source_id": "source_005"
+    },
+    {
+      "event_id": 21,
+      "time": 11.98887879,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 22,
+      "time": 12.118768,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 23,
+      "time": 12.3168309,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 24,
+      "time": 12.32645037,
+      "label": "benign",
+      "source_id": "source_002"
+    },
+    {
+      "event_id": 25,
+      "time": 12.94788339,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 26,
+      "time": 13.46331453,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 27,
+      "time": 14.3129508,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 28,
+      "time": 14.52886143,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 29,
+      "time": 18.09326132,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 30,
+      "time": 18.5037559,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 31,
+      "time": 19.34271995,
+      "label": "benign",
+      "source_id": "source_002"
+    },
+    {
+      "event_id": 32,
+      "time": 19.42131183,
+      "label": "benign",
+      "source_id": "source_005"
+    },
+    {
+      "event_id": 33,
+      "time": 19.54389363,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 34,
+      "time": 20.36096557,
+      "label": "benign",
+      "source_id": "source_004"
+    },
+    {
+      "event_id": 35,
+      "time": 21.17097071,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 36,
+      "time": 21.30798396,
+      "label": "benign",
+      "source_id": "source_004"
+    },
+    {
+      "event_id": 37,
+      "time": 21.57311637,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 38,
+      "time": 22.39715422,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 39,
+      "time": 22.74795133,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 40,
+      "time": 23.50618825,
+      "label": "benign",
+      "source_id": "source_002"
+    },
+    {
+      "event_id": 41,
+      "time": 23.93529888,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 42,
+      "time": 24.30277519,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 43,
+      "time": 24.89776976,
+      "label": "benign",
+      "source_id": "source_004"
+    },
+    {
+      "event_id": 44,
+      "time": 26.96145767,
+      "label": "benign",
+      "source_id": "source_005"
+    },
+    {
+      "event_id": 45,
+      "time": 26.99287013,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 46,
+      "time": 27.99972942,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 47,
+      "time": 28.22758343,
+      "label": "benign",
+      "source_id": "source_002"
+    },
+    {
+      "event_id": 48,
+      "time": 29.57807203,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 49,
+      "time": 30.05059963,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 50,
+      "time": 30.11715184,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 51,
+      "time": 30.20719789,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 52,
+      "time": 30.57071788,
+      "label": "benign",
+      "source_id": "source_004"
+    },
+    {
+      "event_id": 53,
+      "time": 33.58656047,
+      "label": "benign",
+      "source_id": "source_002"
+    },
+    {
+      "event_id": 54,
+      "time": 34.4590052,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 55,
+      "time": 35.22043229,
+      "label": "benign",
+      "source_id": "source_002"
+    },
+    {
+      "event_id": 56,
+      "time": 35.43667523,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 57,
+      "time": 36.43792698,
+      "label": "attack",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 58,
+      "time": 37.37571593,
+      "label": "benign",
+      "source_id": "source_005"
+    },
+    {
+      "event_id": 59,
+      "time": 37.57594013,
+      "label": "benign",
+      "source_id": "source_004"
+    },
+    {
+      "event_id": 60,
+      "time": 37.60656591,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 61,
+      "time": 37.79757177,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 62,
+      "time": 37.89530787,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 63,
+      "time": 38.31687701,
+      "label": "benign",
+      "source_id": "source_005"
+    },
+    {
+      "event_id": 64,
+      "time": 38.48237638,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 65,
+      "time": 39.55593571,
+      "label": "benign",
+      "source_id": "source_005"
+    }
+  ]
+}

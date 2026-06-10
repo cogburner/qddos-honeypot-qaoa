@@ -1,0 +1,110 @@
+{
+  "dataset": "H16",
+  "source_workbook": "H16.xlsx",
+  "sheet": "Sheet2",
+  "num_events": 16,
+  "num_attack_events": 12,
+  "num_benign_events": 4,
+  "notes": [
+    "Parsed events from explicit Excel row ranges.",
+    "Parsed event times from configured time column."
+  ],
+  "events": [
+    {
+      "event_id": 0,
+      "time": 86.94,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 1,
+      "time": 91.23717001,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 2,
+      "time": 91.5749362,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 3,
+      "time": 92.64152772,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 4,
+      "time": 93.61071899,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 5,
+      "time": 94.10019984,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 6,
+      "time": 94.13531017,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 7,
+      "time": 91.5749362,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 8,
+      "time": 94.32390265,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 9,
+      "time": 93.96,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 10,
+      "time": 95.27,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 11,
+      "time": 96.37,
+      "label": "attack",
+      "source_id": "source_001"
+    },
+    {
+      "event_id": 12,
+      "time": 89.87524203,
+      "label": "benign",
+      "source_id": "source_002"
+    },
+    {
+      "event_id": 13,
+      "time": 91.57775787,
+      "label": "benign",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 14,
+      "time": 94.00983288,
+      "label": "benign",
+      "source_id": "source_003"
+    },
+    {
+      "event_id": 15,
+      "time": 95.57484315,
+      "label": "benign",
+      "source_id": "source_002"
+    }
+  ]
+}
