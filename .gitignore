@@ -44,7 +44,6 @@ qiskit-ibm.json
 
 # Raw local data not intended for public release
 raw_private/*
-!raw_private/.gitkeep
 *.xlsx
 *.xls
 ~$*
